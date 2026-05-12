@@ -1,0 +1,16 @@
+{
+  "name": "edupath-ai",
+  "version": "1.0.0",
+  "description": "Adaptive Learning Path Generator powered by Claude AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["education", "ai", "adaptive-learning", "claude"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
